@@ -1,45 +1,46 @@
-# SARS-CoV-2 Sequence Similarity Search and Annotation
+# Reproducible SARS-CoV-2 BLASTN Pipeline
 
 ## Aim
-Search a public nucleotide database with a query sequence using NCBI BLASTN, save the search output, and interpret representative best matches.
+This Level 3 build turns the earlier manual NCBI BLASTN sequence search into a one-command pipeline. It reads the included 210-nt FASTA query, submits a remote BLASTN/megablast search against NCBI `nt`, waits for completion, keeps intermediate files, and writes a final hit summary.
 
-## Query
-- FASTA ID: `NC_045512.2_excerpt`
-- Source: first 210 nucleotides of the SARS-CoV-2 Wuhan-Hu-1 reference genome (NCBI RefSeq accession NC_045512.2).
-- Query length: 210 nt.
-- Important limitation: this is a short excerpt, not the complete 29,903-nt reference genome.
+## Requirements
+- Python 3.9 or newer
+- Internet access
+- No third-party Python packages are required (Python standard library only)
+- NCBI BLAST web service availability
 
-## Search parameters recorded
-- Tool: NCBI BLASTN
-- Program shown in report: BLASTN
-- Database shown in report: `nt` (Nucleotide collection)
-- Search strategy selected on the BLAST page: highly similar sequences (megablast)
-- Organism filter: none
-- Query length: 210 nt
-- BLAST request ID: `K4HWW99C014`
-- Other parameters: left at NCBI defaults; not independently changed or recorded.
+## Run from a clean checkout
+```bash
+python3 scripts/run_pipeline.py
+```
 
-## Files
-- `query_sequence.fasta`: query used for the search.
-- `results/blast_hit_table.csv`: original NCBI BLAST hit table download.
-- `results/blast_alignment.txt`: original NCBI BLAST text report and alignments.
-- `annotation_table.csv`: annotation of eight representative top matches.
+The script must be run from any directory; it locates files relative to itself. The search is live, so hit order and database contents can change over time. NCBI's public BLAST service may take several minutes to return results.
 
-## Main results and interpretation
-The leading hits have 100% query coverage, 100.00% identity, 210/210 matching bases, zero gaps, and an E-value of approximately 7.41e-103. The top records include SARS-CoV-2 sequences labelled as BA.2 and BA.5 clones, clinical/isolate records from different locations, and a synthetic construct.
+Optional: set an email address for NCBI contact information before running:
+```bash
+export NCBI_EMAIL="your-email@example.com"
+python3 scripts/run_pipeline.py
+```
 
-These results strongly support that the query fragment matches SARS-CoV-2 nucleotide records. However, the query is only 210 nt long and the same fragment occurs in many records. Therefore, it cannot uniquely identify a particular isolate, geographic origin, or variant/lineage. A longer sequence, ideally the complete genome or informative variable regions, would be needed for lineage-level conclusions.
+## Parameters
+All main search parameters are grouped at the top of `scripts/run_pipeline.py`: query path, NCBI endpoint, program, database, megablast setting, E-value, hit-list size, polling interval, and maximum wait time. Edit those values in one place.
 
-## How to reproduce
-1. Open https://blast.ncbi.nlm.nih.gov/Blast.cgi
-2. Choose Nucleotide BLAST (blastn).
-3. Paste the contents of `query_sequence.fasta`.
-4. Select the `nt` nucleotide database.
-5. Choose highly similar sequences (megablast); leave the organism filter blank.
-6. Submit the search.
-7. Download the hit table as CSV and the full report as Text.
-8. Compare the new output with the files in `results/` and update the annotation table if results change.
+## Pipeline stages and intermediate files
+1. **Read input** — validates `query_sequence.fasta` and records the query ID and length.
+2. **Submit search** — sends the FASTA query to NCBI BLAST and saves `results/submission_response.txt` plus `results/submission_metadata.json` (including the request ID and search parameters).
+3. **Wait and retrieve** — checks the NCBI job status at intervals of at least 60 seconds; saves the last status in `results/blast_status.txt` and the returned tabular BLAST report in `results/blast_hits_raw.tsv`.
+4. **Summarize** — parses the 12-column tabular report and writes `results/hit_summary.csv` with query coverage, plus `results/pipeline_report.txt`.
 
-## Software and data source
+All generated intermediate and final files are kept in `results/` for inspection and reproducibility.
+
+## Existing analysis and interpretation
+The query is the first 210 nucleotides of the SARS-CoV-2 Wuhan-Hu-1 reference genome (RefSeq `NC_045512.2`). The previous manual BLAST result showed 100% identity and 100% query coverage for several records. This short conserved fragment can support a SARS-CoV-2 sequence match, but it cannot uniquely identify an isolate, geographic origin, or lineage. A fresh run may return a different hit order because the public database changes.
+
+The original manual BLAST downloads are retained as `results/blast_hit_table.csv` and `results/blast_alignment.txt`; the new automated run writes separate files so the original evidence is not overwritten.
+
+## Data source and API
+- Query reference: https://www.ncbi.nlm.nih.gov/nuccore/NC_045512.2
 - NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
-- NCBI RefSeq query record: https://www.ncbi.nlm.nih.gov/nuccore/NC_045512.2
+- NCBI BLAST Common URL API documentation: https://blast.ncbi.nlm.nih.gov/doc/blast-help/urlapi.html
+
+The pipeline makes one search submission and polls the resulting request ID no more frequently than once per minute, following NCBI's public-service guidance. This is intended for occasional student-scale runs, not bulk submissions.

@@ -1,0 +1,12 @@
+{
+  "rid": "K4S5DPVZ014",
+  "submitted_utc": "2026-12-28T13:14:22.602650+00:00",
+  "program": "blastn",
+  "database": "nt",
+  "megablast": "on",
+  "expect_value": "10",
+  "hitlist_size": "50",
+  "query_fasta": "query_sequence.fasta",
+  "query_length_nt": 210,
+  "tool": "blast_sequence_annotation_pipeline"
+}

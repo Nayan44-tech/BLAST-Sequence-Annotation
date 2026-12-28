@@ -1,0 +1,2719 @@
+RID: K4HWW99C014	
+Job Title:SARS-CoV-2 Sequence Similarity Search				
+Program: BLASTN 
+Database: nt Nucleotide collection (nt)
+Query #1: NC_045512.2_excerpt Query ID: lcl|Query_268505 Length: 210
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30128      PV800153.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29891      PV800152.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30122      PV800151.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29885      PV800150.1       
+Synthetic construct clone pBAC-SARS-CoV-2 BA.5, complete sequence synthetic co... NA              32630      388    388   100%  7e-103 100.00 37252      PX352983.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29847      PV891273.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29847      PV874194.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29844      PV848593.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29844      PV848592.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29844      PV848591.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29901      PV714139.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV612061.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV612060.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV612059.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV612058.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29896      PV242205.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      OU042599.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OU042666.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      OU042444.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      OU042443.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29812      PQ594542.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29789      PQ594522.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29808      PQ594517.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29793      PQ594502.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005376.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005375.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005374.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005373.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005372.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005300.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005283.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29903      PV005282.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29827      PQ791769.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102105.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102101.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102097.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102088.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102083.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102078.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV102072.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101693.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101682.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101667.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101655.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101986.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101959.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101955.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29886      OV101950.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29898      OV101947.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101943.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101941.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101940.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101937.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101932.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101931.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101393.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101918.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101389.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29883      OV101857.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101749.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101344.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101339.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101462.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101778.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101534.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29872      OV101525.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101268.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101256.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101255.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101241.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101238.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29839      OV101237.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101235.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101231.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101230.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101229.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29872      OV101228.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101227.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101222.1       
+Severe acute respiratory syndrome coronavirus 2 isolate 1 geno... Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29884      OV101219.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29891      QB354134.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29875      QB159728.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29875      QB159727.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29746      QB158881.1       
+Synthetic construct clone pBAC-dE-SARS-CoV-2-nLuc USA-WA1/2020... synthetic co... NA              32630      388    388   100%  7e-103 100.00 38570      PZ600215.1       
+Synthetic construct clone pBAC-SARS-CoV-2-nLuc USA-WA1/2020,...   synthetic co... NA              32630      388    388   100%  7e-103 100.00 38764      PZ600214.1       
+Synthetic construct clone pBAC-dE-SARS-CoV-2 USA-WA1/2020,...     synthetic co... NA              32630      388    388   100%  7e-103 100.00 38414      PZ600213.1       
+Synthetic construct clone pBAC-SARS-CoV-2 USA-WA1/2020, comple... synthetic co... NA              32630      388    388   100%  7e-103 100.00 38608      PZ600212.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30422      PX943838.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30623      PX943837.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30617      PX943836.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30623      PX943835.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30422      PX943834.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30617      PX943833.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30478      PX943832.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30670      PX943831.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30673      PX943830.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29870      PZ028379.1       
+Mutant Severe acute respiratory syndrome coronavirus 2 clone...   Severe acute... NA              2697049    388    388   100%  7e-103 100.00 30128      PX937219.1       
+Severe acute respiratory syndrome coronavirus 2 isolate...        Severe acute... NA              2697049    388    388   100%  7e-103 100.00 29808      PX655668.1       
+
+
+Alignments:
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.2_nLuc, complete genome
+Sequence ID: PV800153.1 Length: 30128
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/WA1/2020-MA clone SARS-CoV-2-BA.2_MA, complete genome
+Sequence ID: PV800152.1 Length: 29891
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.5_nLuc, complete genome
+Sequence ID: PV800151.1 Length: 30122
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/WA1/2020-MA clone SARS-CoV-2-BA.5_MA, complete genome
+Sequence ID: PV800150.1 Length: 29885
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Synthetic construct clone pBAC-SARS-CoV-2 BA.5, complete sequence
+Sequence ID: PX352983.1 Length: 37252
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/MAR/LF.7.3/2024, complete genome
+Sequence ID: PV891273.1 Length: 29847
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/IRL/AIIDV3444/2023, complete genome
+Sequence ID: PV874194.1 Length: 29847
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Vero/MAR/P3 Jouh Vero/2022, complete genome
+Sequence ID: PV848593.1 Length: 29844
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Vero/MAR/P1 Jouh Vero/2022, complete genome
+Sequence ID: PV848592.1 Length: 29844
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Vero/MAR/P2 Jouh Vero/2022, complete genome
+Sequence ID: PV848591.1 Length: 29844
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/USA-WA1-2020-p4-VeroE6/2020, complete genome
+Sequence ID: PV714139.1 Length: 29901
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/SWE/T-18489433/2020, complete genome
+Sequence ID: PV612061.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/SWE/T-18490549/2020, complete genome
+Sequence ID: PV612060.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/SWE/T-18488161/2020, complete genome
+Sequence ID: PV612059.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/SWE/T-18486187/2020, complete genome
+Sequence ID: PV612058.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/CAT/ROU/SARS-CoV2-CAT-RO-ELZA-2020/2020, complete genome
+Sequence ID: PV242205.1 Length: 29896
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate hCoV-19/Switzerland/ZH-UZH-IMV-3ba479d4/2021 genome assembly, chromosome: 1
+Sequence ID: OU042599.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate hCoV-19/Switzerland/AG-UZH-IMV-3ba483a2/2021 genome assembly, chromosome: 1
+Sequence ID: OU042666.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate hCoV-19/Switzerland/ZH-UZH-IMV-3ba47659/2021 genome assembly, chromosome: 1
+Sequence ID: OU042444.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate hCoV-19/Switzerland/ZH-UZH-IMV-3ba475f0/2021 genome assembly, chromosome: 1
+Sequence ID: OU042443.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Neovison vison/USA/MN09N-221/2022, complete genome
+Sequence ID: PQ594542.1 Length: 29812
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Neovison vison/USA/MN08N-196/2022, complete genome
+Sequence ID: PQ594522.1 Length: 29789
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Neovison vison/USA/MN08N-177/2022, complete genome
+Sequence ID: PQ594517.1 Length: 29808
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/Neovison vison/USA/MN07N-227/2022, complete genome
+Sequence ID: PQ594502.1 Length: 29793
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-308/2020, complete genome
+Sequence ID: PV005376.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-242/2020, complete genome
+Sequence ID: PV005375.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-237/2020, complete genome
+Sequence ID: PV005374.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-230/2020, complete genome
+Sequence ID: PV005373.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-118/2020, complete genome
+Sequence ID: PV005372.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-BioR-219/2020, complete genome
+Sequence ID: PV005300.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-S19/2020, complete genome
+Sequence ID: PV005283.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/NJ-NYGC-NJ-S10/2020, complete genome
+Sequence ID: PV005282.1 Length: 29903
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/FL-BPHL-4055/2020, complete genome
+Sequence ID: PQ791769.1 Length: 29827
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102105.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102101.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102097.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102088.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102083.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102078.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV102072.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101693.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101682.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101667.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101655.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101986.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101959.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101955.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101950.1 Length: 29886
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101947.1 Length: 29898
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101943.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101941.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101940.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101937.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101932.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101931.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101393.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101918.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101389.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101857.1 Length: 29883
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101749.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101344.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101339.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101462.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101778.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101534.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101525.1 Length: 29872
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101268.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101256.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101255.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101241.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101238.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101237.1 Length: 29839
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101235.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101231.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101230.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101229.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101228.1 Length: 29872
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101227.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101222.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate 1 genome assembly, chromosome: 1
+Sequence ID: OV101219.1 Length: 29884
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/BRA/ITpS_2NO_001s1_001/2026, complete genome
+Sequence ID: QB354134.1 Length: 29891
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/CHN/2026072709/2026, complete genome
+Sequence ID: QB159728.1 Length: 29875
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/CHN/2026072708/2026, complete genome
+Sequence ID: QB159727.1 Length: 29875
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/CHN/2026082812/2026, complete genome
+Sequence ID: QB158881.1 Length: 29746
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Synthetic construct clone pBAC-dE-SARS-CoV-2-nLuc USA-WA1/2020, complete sequence
+Sequence ID: PZ600215.1 Length: 38570
+Range 1: 620 to 829
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  620  ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  679
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  680  GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  739
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  740  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  799
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  800  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  829
+
+
+
+
+>Synthetic construct clone pBAC-SARS-CoV-2-nLuc USA-WA1/2020, complete sequence
+Sequence ID: PZ600214.1 Length: 38764
+Range 1: 620 to 829
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  620  ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  679
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  680  GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  739
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  740  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  799
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  800  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  829
+
+
+
+
+>Synthetic construct clone pBAC-dE-SARS-CoV-2 USA-WA1/2020, complete sequence
+Sequence ID: PZ600213.1 Length: 38414
+Range 1: 620 to 829
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  620  ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  679
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  680  GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  739
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  740  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  799
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  800  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  829
+
+
+
+
+>Synthetic construct clone pBAC-SARS-CoV-2 USA-WA1/2020, complete sequence
+Sequence ID: PZ600212.1 Length: 38608
+Range 1: 620 to 829
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  620  ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  679
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  680  GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  739
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  740  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  799
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  800  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  829
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-JN.1-Nluc, complete genome
+Sequence ID: PX943838.1 Length: 30422
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-JN.1-GFP, complete genome
+Sequence ID: PX943837.1 Length: 30623
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-JN.1-mCherry, complete genome
+Sequence ID: PX943836.1 Length: 30617
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.2.86-GFP, complete genome
+Sequence ID: PX943835.1 Length: 30623
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.2.86-Nluc, complete genome
+Sequence ID: PX943834.1 Length: 30422
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.2.86-mCherry, complete genome
+Sequence ID: PX943833.1 Length: 30617
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-WA1-Nluc, complete genome
+Sequence ID: PX943832.1 Length: 30478
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-WA1-GFP, complete genome
+Sequence ID: PX943831.1 Length: 30670
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-WA1-mCherry, complete genome
+Sequence ID: PX943830.1 Length: 30673
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/KAZ/Gvar18/2021 ORF1ab polyprotein (ORF1ab), ORF1a polyprotein (ORF1ab), surface glycoprotein (S), ORF3a protein (ORF3a), envelope protein (E), membrane glycoprotein (M), ORF6 protein (ORF6), ORF7a protein (ORF7a), and ORF7b (ORF7b) genes, complete cds; ORF8 gene, complete sequence; and nucleocapsid phosphoprotein (N) and ORF10 protein (ORF10) genes, complete cds
+Sequence ID: PZ028379.1 Length: 29870
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Mutant Severe acute respiratory syndrome coronavirus 2 clone SARS-CoV-2-BA.1_nLuc, complete genome
+Sequence ID: PX937219.1 Length: 30128
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 isolate SARS-CoV-2/human/USA/S32_WT817-swab/2023 ORF1ab polyprotein (ORF1ab), ORF1a polyprotein (ORF1ab), surface glycoprotein (S), ORF3a protein (ORF3a), envelope protein (E), membrane glycoprotein (M), ORF6 protein (ORF6), ORF7a protein (ORF7a), and ORF7b (ORF7b) genes, complete cds; ORF8 gene, complete sequence; and nucleocapsid phosphoprotein (N) and ORF10 protein (ORF10) genes, complete cds
+Sequence ID: PX655668.1 Length: 29808
+Range 1: 1 to 210
+
+Score:388 bits(210), Expect:7e-103, 
+Identities:210/210(100%),  Gaps:0/210(0%), Strand: Plus/Plus
+
+Query  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1    ATTAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT  60
+
+Query  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  61   GTTCTCTAAACGAACTTTAAAATCTGTGTGGCTGTCACTCGGCTGCATGCTTAGTGCACT  120
+
+Query  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+            ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  121  CACGCAGTATAATTAATAACTAATTACTGTCGTTGACAGGACACGAGTAACTCGTCTATC  180
+
+Query  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+            ||||||||||||||||||||||||||||||
+Sbjct  181  TTCTGCAGGCTGCTTACGGTTTCGTCCGTG  210
+
+
+
+
+
+
+
+		
+
+

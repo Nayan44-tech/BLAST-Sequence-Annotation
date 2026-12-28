@@ -1,0 +1,12 @@
+NCBI BLASTN pipeline report
+Run completed (UTC): 2026-12-28T13:15:26.736609+00:00
+Query: NC_045512.2_excerpt
+Query length: 210 nt
+Program/database: blastn/nt
+Megablast: on
+Hits parsed: 50
+Top accession: PP316598.1
+Top-hit identity: 100.000%
+Top-hit alignment length: 210 nt
+Top-hit E-value: 1.63e-103
+Interpretation: similarity supports a sequence match; a short fragment alone does not establish a unique isolate or lineage.
